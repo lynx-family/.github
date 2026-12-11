@@ -6,6 +6,7 @@ Lynx is a _family_ of open-source technologies empowering developers to use thei
 | :-: | :-: | :-: | :-: |
 | [Rspeedy][5] | [![Rspeedy][6]][5] | [Lynx for Web][7] | [![Lynx for Web][8]][7] |
 | [Lynx Devtool][9] | [![Devtool][10]][9] | [PrimJS][11] | [![PrimJS][12]][11] |
+| [Lynx GenUI][13] | [![Lynx GenUI][14]][13] | | |
 
 We have more to offer in the future. Stay tuned!
 
@@ -21,3 +22,5 @@ We have more to offer in the future. Stay tuned!
 [10]: https://github.com/user-attachments/assets/732c3715-5502-4472-8c89-993ea818e2ab
 [11]: https://github.com/lynx-family/primjs
 [12]: https://github.com/user-attachments/assets/2f542669-8aad-42ef-9de5-fd3d2f0797ae
+[13]: https://github.com/lynx-family/lynx-stack/tree/main/packages/genui
+[14]: https://github.com/user-attachments/assets/18060fae-512b-4e83-8e6c-6ade72de142e
